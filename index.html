@@ -44,15 +44,15 @@
 
     <section id="family-tree">
       <h2>Family Tree Database (58,857 people)</h2>
-      <p>My family tree app, holding 58,857 people. It stores the tree as a real database with a viewer on top, so every person and every line back through the generations can be explored. The whole tree is a directed acyclic graph with zero cycles, so no one can end up as their own ancestor. Built with: TypeScript on Node loads all 58,857 people into PostgreSQL; Vite, React and TypeScript front end with hand-written CSS.</p>
+      <p>My family tree app, holding 58,857 people and about 76,950 parent links. It stores the tree as a real database with a viewer on top, so every person and every line back through the generations can be explored. The whole tree is a directed acyclic graph with zero cycles, so no one can end up as their own ancestor; a verification run found no hard errors and no ancestry loops, the tree was checked by hand against the source books, and some ancestors are reached by hundreds of separate lines. Built with: TypeScript on Node loads all 58,857 people into PostgreSQL; Vite, React and TypeScript front end with hand-written CSS.</p>
     </section>
 
     <section id="tools">
       <h2>Tools I built</h2>
       <p><strong>bottlekeeper.</strong> A homemade launcher for running Windows games on an Apple Silicon Mac. It sets up a separate Wine "bottle" for each game, installs Windows Steam into it, applies per-game settings, and backs up and restores saves.</p>
       <p><strong>Garage conversion floor plan.</strong> An interactive floor plan for turning my 20×20 garage into a room, with a dimensioned plan view and a 3D-style axonometric view showing the bath, closet, stairs, and office.</p>
-      <p><strong>Sacred Gold flag fix.</strong> A patch for the Pokémon Sacred Gold v1.05 "Complete" hack that fixes black screens and save corruption around the Safari Zone and Route 47. Built with: a byte-level binary patch to the game's script data, shipped as a patch file only (no ROM).</p>
-      <p><strong>Storm Silver flag fix.</strong> A sister patch to the Sacred Gold flag fix, made for the Storm Silver edition of the same Pokémon hack. Built with: same approach as the Sacred Gold fix, a patch-only fix for a sister ROM hack.</p>
+      <p><strong>Sacred Gold flag fix.</strong> A patch for the Pokémon Sacred Gold v1.05 "Complete" hack that fixes black screens and save corruption around the Safari Zone and Route 47, traced to the hack's added scripts using event flags and variables numbered past the space the save sets aside for them. It moves 179 of those flag and variable IDs, across 579 binary edits, into slots checked to be unused across all 965 script files and 491 event files. Built with: a byte-level binary patch to the game's script data, shipped as a patch file only (no ROM).</p>
+      <p><strong>Storm Silver flag fix.</strong> A sister patch for the Storm Silver v1.05 "Complete" edition of the same Pokémon hack, fixing the same black screens and save corruption around the Safari Zone and Route 47, which came from scripts using flags and variables numbered past the space the save sets aside for them. It moves 179 of those flag and variable IDs, across 579 binary edits, into slots checked to be unused across all 965 script files and 491 event files. Built with: a byte-level binary patch to the game's script data, shipped as a patch file only (no ROM).</p>
       <p><strong>War Thunder macOS launch fix.</strong> Scripts that repair the Steam install layout when War Thunder gets stuck on a dead launcher on some Macs, especially Apple Silicon. It restores the install; it doesn't modify the game.</p>
     </section>
 
@@ -66,7 +66,7 @@
         <h3>Mamma Rosa Ristorante</h3>
         <p class="label">Built for Mamma Rosa Ristorante</p>
         <img src="images/mammarosa.png" alt="Mamma Rosa Ristorante homepage" width="1440" height="900" loading="lazy">
-        <p>Designed and built a new website for the restaurant. Online ordering on the restaurant's site, with each order printing automatically as a ticket in the kitchen. Built with: a Node print agent on the restaurant's Windows PC picks up web orders and prints them as kitchen tickets. The site is built with HTML and Tailwind.</p>
+        <p>Designed and built a new website for the restaurant. Online ordering on the restaurant's site, with each order printing automatically as a ticket in the kitchen within seconds, exactly once, with failed prints flagged. Built with: a Node print agent on the restaurant's Windows PC picks up web orders and prints them as kitchen tickets. The site is built with HTML and Tailwind.</p>
         <a class="link" href="https://mammarosaristorante.com">mammarosaristorante.com</a>
       </article>
 
@@ -82,7 +82,7 @@
         <h3>The 800 Club</h3>
         <p class="label">Built for The 800 Club</p>
         <img src="images/800club.png" alt="The 800 Club storefront homepage" width="1440" height="900" loading="lazy">
-        <p>Designed and built a new online store for the clothing brand. Built with: Next.js · React · Tailwind · TypeScript.</p>
+        <p>Designed and built a custom online store for the clothing brand, replacing their Squarespace store. Built with: Next.js · React · Tailwind · TypeScript.</p>
         <a class="link" href="https://the800.club">the800.club</a>
       </article>
 
@@ -173,12 +173,19 @@
         <p>Designed and built a website for Mason Carbone's music marketing business. Built with: Next.js · React · Tailwind · TypeScript.</p>
         <a class="link" href="https://carbonixconsulting.com">carbonixconsulting.com</a>
       </article>
+
+      <article class="card">
+        <h3>King Athletawear</h3>
+        <p class="label">Built for King Athletawear</p>
+        <img src="images/king-athletawear.png" alt="King Athletawear rebuilt homepage" width="1440" height="900" loading="lazy">
+        <p>Rebuilt the custom team wear company's website from scratch, so it loads far faster and is easier for search engines to read. The page's JavaScript dropped from 389 KB to 14 KB, and its mobile performance score rose from 87 to 100.</p>
+      </article>
     </div>
 
     <section id="client-crm">
       <h2>Client CRM</h2>
       <p class="label">Built for a client</p>
-      <p>Designed and built a private CRM for a client, bringing their contacts, deals, and day-to-day work into one place.</p>
+      <p>Designed and built a private CRM for a client with several brands, bringing their contacts, deals, orders, payments, and e-signed agreements into one place.</p>
     </section>
 
     <section id="outhouse">
